@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Condensed:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Humare Ram Festival Palette */
+    --background: 0.09 0.03 265;
+    --foreground: 0.97 0.01 80;
+    --card: 0.12 0.04 265;
+    --card-foreground: 0.97 0.01 80;
+    --popover: 0.12 0.04 265;
+    --popover-foreground: 0.97 0.01 80;
+    --primary: 0.72 0.19 50;
+    --primary-foreground: 0.09 0.03 265;
+    --secondary: 0.18 0.05 265;
+    --secondary-foreground: 0.97 0.01 80;
+    --muted: 0.18 0.05 265;
+    --muted-foreground: 0.65 0.04 265;
+    --accent: 0.65 0.22 35;
+    --accent-foreground: 0.09 0.03 265;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.25 0.06 265;
+    --input: 0.22 0.06 265;
+    --ring: 0.72 0.19 50;
+    --chart-1: 0.72 0.19 50;
+    --chart-2: 0.85 0.18 85;
+    --chart-3: 0.75 0.22 195;
+    --chart-4: 0.65 0.28 330;
+    --chart-5: 0.55 0.25 265;
+    --sidebar: 0.12 0.04 265;
+    --sidebar-foreground: 0.97 0.01 80;
+    --sidebar-primary: 0.72 0.19 50;
+    --sidebar-primary-foreground: 0.09 0.03 265;
+    --sidebar-accent: 0.18 0.05 265;
+    --sidebar-accent-foreground: 0.97 0.01 80;
+    --sidebar-border: 0.25 0.06 265;
+    --sidebar-ring: 0.72 0.19 50;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Anton", sans-serif;
+    letter-spacing: 0.02em;
+  }
+}
+
+@layer utilities {
+  .font-anton {
+    font-family: "Anton", sans-serif;
+  }
+
+  .font-roboto-condensed {
+    font-family: "Roboto Condensed", sans-serif;
+  }
+
+  .font-inter {
+    font-family: "Inter", sans-serif;
+  }
+
+  .neon-glow-cyan {
+    text-shadow: 0 0 10px oklch(0.85 0.22 195), 0 0 20px oklch(0.85 0.22 195), 0
+      0 40px oklch(0.85 0.22 195);
+  }
+
+  .neon-glow-pink {
+    text-shadow: 0 0 10px oklch(0.65 0.28 330), 0 0 20px oklch(0.65 0.28 330), 0
+      0 40px oklch(0.65 0.28 330);
+  }
+
+  .neon-glow-gold {
+    text-shadow: 0 0 10px oklch(0.85 0.18 85), 0 0 20px oklch(0.85 0.18 85), 0 0
+      40px oklch(0.85 0.18 85);
+  }
+
+  .neon-border-cyan {
+    box-shadow: 0 0 8px oklch(0.85 0.22 195), 0 0 16px
+      oklch(0.85 0.22 195 / 0.5);
+  }
+
+  .neon-border-gold {
+    box-shadow: 0 0 8px oklch(0.85 0.18 85), 0 0 16px oklch(0.85 0.18 85 / 0.5);
+  }
+
+  .neon-border-pink {
+    box-shadow: 0 0 8px oklch(0.65 0.28 330), 0 0 16px
+      oklch(0.65 0.28 330 / 0.5);
+  }
+
+  .text-shadow-lg {
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.8), 0 4px 40px rgba(0, 0, 0, 0.6);
+  }
+
+  .gradient-saffron-gold {
+    background: linear-gradient(
+      135deg,
+      oklch(0.65 0.22 35),
+      oklch(0.85 0.18 85)
+    );
+  }
+
+  .gradient-midnight {
+    background: linear-gradient(
+      180deg,
+      oklch(0.09 0.03 265),
+      oklch(0.12 0.04 265)
+    );
+  }
+
+  .section-divider {
+    background: linear-gradient(
+      90deg,
+      transparent,
+      oklch(0.65 0.22 35 / 0.6),
+      oklch(0.85 0.18 85 / 0.6),
+      transparent
+    );
+    height: 2px;
+  }
+}
