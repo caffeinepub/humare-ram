@@ -232,6 +232,7 @@ export default function MediaGallerySection() {
               type="button"
               key={cat.id}
               onClick={() => setActiveCategory(cat.id)}
+              data-ocid="gallery.filter.tab"
               className={`font-roboto-condensed text-xs font-bold tracking-widest px-5 py-3 border-2 transition-all duration-200 ${
                 activeCategory === cat.id
                   ? "border-neon-pink text-midnight-blue bg-neon-pink neon-border-pink"
@@ -245,10 +246,11 @@ export default function MediaGallerySection() {
 
         {/* Masonry Grid */}
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
-          {filtered.map((item) => (
+          {filtered.map((item, index) => (
             <button
               type="button"
               key={item.id}
+              data-ocid={`gallery.item.${index + 1}`}
               className={`relative overflow-hidden cursor-pointer group break-inside-avoid w-full text-left ${
                 item.span === "wide" ? "sm:col-span-2" : ""
               }`}

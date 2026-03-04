@@ -76,10 +76,10 @@ export default function HeroSection() {
           }}
         >
           <iframe
-            src="https://www.youtube.com/embed/LYgE0sT11Xc?autoplay=1&mute=1&controls=0&loop=1&playlist=LYgE0sT11Xc&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&disablekb=1"
+            src="https://www.youtube.com/embed/LYgE0sT11Xc?autoplay=1&mute=1&controls=0&loop=1&playlist=LYgE0sT11Xc&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&disablekb=1&enablejsapi=1&playsinline=1"
             title="Humare Ram Background"
             frameBorder="0"
-            allow="autoplay; encrypted-media"
+            allow="autoplay; encrypted-media; picture-in-picture"
             className="w-full h-full"
             style={{ pointerEvents: "none" }}
           />
